@@ -26,7 +26,7 @@ async function createPanel() {
             localStorage.setItem('selectedSlug', slug);
             console.log('Clicked slug saved:', slug);
             window.location.href = 'customize.html';
-            
+
         });
 
         container.appendChild(panel);
@@ -59,8 +59,8 @@ async function fetchFrontImages() {
     for (const slug of slugs) {
         const response = await fetch(`https://custmize.digitalgo.net/api/get_single_product/${slug}`);
         const data = await response.json();
-        data.data.image?images.push(data.data.image):images.push(data.data.colors[0].front_image);
-        
+        data.data.image ? images.push(data.data.image) : images.push(data.data.colors[0].front_image);
+
         titles.push(data.data.title);
     }
 }
