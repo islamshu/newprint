@@ -92,7 +92,6 @@ async function fetchslugs() {
 }
 
 function setGuidnessImages(apiUrl) {
-    alert()
     fetch(apiUrl)
         .then(response => {
             if (!response.ok) {
